@@ -1,0 +1,13 @@
+pandas
+pyarrow
+azure-eventhub
+azure-cosmos
+azure-functions
+azure-ai-contentsafety
+openai
+streamlit
+plotly
+python-dotenv
+scikit-learn
+pytest
+ruff
