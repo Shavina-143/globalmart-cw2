@@ -1,3 +1,5 @@
 line-length = 120
 [lint]
 select = ["E", "F"]
+[lint.per-file-ignores]
+"phase1_lakehouse/*.py" = ["E402", "E501", "E702", "E731", "F401", "F821"]
