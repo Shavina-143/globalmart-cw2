@@ -1,0 +1,17 @@
+rows, columns: (9000, 9)
+ProductID                 int64
+ProductCategory             str
+ProductBrand                str
+ProductPrice            float64
+CustomerAge               int64
+CustomerGender            int64
+PurchaseFrequency         int64
+CustomerSatisfaction      int64
+PurchaseIntent            int64
+dtype: object
+empty cells: 0 | repeated rows: 0
+different ProductIDs: 9000
+PurchaseIntent
+1    0.566
+0    0.434
+Name: proportion, dtype: float64

@@ -1,0 +1,1 @@
+0dae140074c01ed65de238de5214298f3fe15c3ea88d149f3f0a6242625f377e  data/raw/consumer_electronics_sales_data.csv
